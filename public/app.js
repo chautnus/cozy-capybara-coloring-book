@@ -301,8 +301,8 @@ const CANADA_PAGES = [
     "province": "Northern Manitoba",
     "caption": "Wild autumn subarctic landscape in Churchill, Manitoba. A magnificent polar bear mother and her playful cub walk across ...",
     "src": "assets/canada/processed/page_27_clean.png",
-    "density": "38.08%",
-    "is_redesigned": false
+    "density": "11.59%",
+    "is_redesigned": true
   },
   {
     "page": 28,
@@ -311,8 +311,8 @@ const CANADA_PAGES = [
     "province": "Saskatchewan",
     "caption": "Classic rural Canadian prairie icon in Saskatchewan. A row of towering historic wooden grain elevators with chiseled geo...",
     "src": "assets/canada/processed/page_28_clean.png",
-    "density": "33.27%",
-    "is_redesigned": false
+    "density": "13.89%",
+    "is_redesigned": true
   },
   {
     "page": 29,
@@ -321,8 +321,8 @@ const CANADA_PAGES = [
     "province": "Yukon Territory",
     "caption": "Dramatic subarctic wilderness of Tombstone Territorial Park along the Dempster Highway. In the foreground, low-lying cri...",
     "src": "assets/canada/processed/page_29_clean.png",
-    "density": "38.53%",
-    "is_redesigned": false
+    "density": "14.06%",
+    "is_redesigned": true
   },
   {
     "page": 30,
@@ -331,8 +331,8 @@ const CANADA_PAGES = [
     "province": "Northwest Territories",
     "caption": "Powerful Alexandra Falls in the Northwest Territories. A wide, thunderous curtain of water drops in tiered cascading ban...",
     "src": "assets/canada/processed/page_30_clean.png",
-    "density": "33.02%",
-    "is_redesigned": false
+    "density": "14.06%",
+    "is_redesigned": true
   }
 ];
 

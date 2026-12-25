@@ -125,7 +125,7 @@ def build_etsy_bundle(
     """Builds complete Etsy digital download bundle and ZIP packages."""
     output_dir.mkdir(parents=True, exist_ok=True)
     images = sorted(
-        [f for f in processed_dir.glob("page_*_clean.png")],
+        [f for f in processed_dir.glob("page_*_clean.png") if re.fullmatch(r"page_\d{2}_clean", f.stem)],
         key=lambda p: int(re.search(r"\d+", p.stem).group(0)) if re.search(r"\d+", p.stem) else 0,
     )
     print(f"[INFO] Packaging {len(images)} Canada images for Etsy...")

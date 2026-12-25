@@ -136,7 +136,7 @@ SCENE_PROMPTS = {
         "powerful Alexandra Falls on the Hay River in autumn, Northwest Territories, Canada. "
         "A wide thunderous curtain of water drops in 4 to 5 wide tiered cascading bands over a sheer thirty-two-meter limestone cliff "
         "into a deep gorge with clean hollow white rock facets. "
-        "The gorge rim is crowned with golden northern birches and dark spruces stylized into spacious 3-tiered woodblock canopy planes under an open sky."
+        "The gorge rim is crowned with golden northern birches and evergreen spruces stylized into spacious 3-tiered woodblock canopy planes with clean hollow white interiors under an open sky."
     )
 }
 

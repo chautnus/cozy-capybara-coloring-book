@@ -52,7 +52,7 @@ def build_canada_interior(
     """Compiles all processed Canada coloring pages into KDP interior PDF."""
     output_pdf.parent.mkdir(parents=True, exist_ok=True)
     images = sorted(
-        [f for f in processed_dir.glob("page_*_clean.png")],
+        [f for f in processed_dir.glob("page_*_clean.png") if re.fullmatch(r"page_\d{2}_clean", f.stem)],
         key=lambda p: int(re.search(r"\d+", p.stem).group(0)) if re.search(r"\d+", p.stem) else 0,
     )
 
