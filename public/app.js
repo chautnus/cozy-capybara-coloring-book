@@ -866,6 +866,12 @@ function switchBook(bookId) {
     tagCloud.innerHTML = cfg.tags.map(t => `<span class="pill">${t}</span>`).join("");
   }
 
+  // Toggle Colored Showcase section (Book 2: Autumn in Canada)
+  const coloredShowcase = document.getElementById("colored-showcase");
+  if (coloredShowcase) {
+    coloredShowcase.style.display = bookId === "canada" ? "" : "none";
+  }
+
   // Render Gallery
   renderActiveBookPages("all");
   renderPublishingGuide(currentGuideChannel);
@@ -889,7 +895,7 @@ function renderActiveBookPages(filterId = "all") {
           ? `<span class="badge-status-ok" style="background:#2e7d32;color:#fff;padding:3px 8px;border-radius:12px;font-size:11px;font-weight:600;margin-left:auto;">ĐÃ REDESIGN • ${item.density} NÉT</span>`
           : `<span class="badge-status-wait" style="background:#e65100;color:#fff;padding:3px 8px;border-radius:12px;font-size:11px;font-weight:600;margin-left:auto;">CHỜ QUOTA (~40m)</span>`)
       : "";
-    const imgSrc = `${item.src}?v=3`;
+    const imgSrc = `${item.src}?v=4`;
     return `
     <article class="page-card" data-page="${item.page}">
       <div class="page-card-header">
